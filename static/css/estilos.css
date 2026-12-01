@@ -1,0 +1,136 @@
+/* ==========================================================
+   Examen Programación Web - Bernardo Aguirre D.
+   Hoja de estilos del proyecto Flask
+   ========================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+/* ---------------- Menú principal ---------------- */
+.pagina-menu {
+    background-color: #f0f0f0;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    padding: 56px 28px;
+}
+
+.boton-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+    color: #ffffff;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    text-decoration: none;
+    transition: filter 0.15s ease;
+}
+
+.boton-menu:hover,
+.boton-menu:focus-visible {
+    filter: brightness(1.1);
+}
+
+.boton-ejercicio1 {
+    background-color: #b00eb0; /* morado */
+}
+
+.boton-ejercicio2 {
+    background-color: #8bc820; /* verde */
+}
+
+/* ---------------- Tarjeta de formulario ---------------- */
+.tarjeta {
+    max-width: 540px;
+    margin: 10px auto;
+    padding: 30px 20px 24px;
+    background-color: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta h1 {
+    margin: 10px 0 16px;
+    text-align: center;
+    font-size: 32px;
+    color: #333333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 8px 0 6px;
+    text-align: center;
+    font-size: 16px;
+    color: #555555;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.boton {
+    align-self: center;
+    margin-top: 16px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #0069d9;
+}
+
+/* ---------------- Resultados y mensajes ---------------- */
+.resultado p,
+.mensaje {
+    margin: 16px 0 0;
+    font-size: 16px;
+    color: #000000;
+}
+
+.mensaje-error {
+    color: #c0392b;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 24px;
+    font-size: 14px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.volver:hover {
+    text-decoration: underline;
+}
